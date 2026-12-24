@@ -1,0 +1,15 @@
+{
+  "id": "cpr-fumble-recovery-fix",
+  "title": "CPR Fumble Recovery Fix",
+  "description": "Makes the Solo's Fumble Recovery work again on attack rolls in Cyberpunk RED 0.93.x. With 4 or more points, a natural 1 stays a 1 and nothing is subtracted.",
+  "version": "1.0.0",
+  "authors": [{ "name": "kallesen1990" }],
+  "compatibility": { "minimum": "13", "verified": "13" },
+  "relationships": {
+    "systems": [{ "id": "cyberpunk-red-core", "type": "system", "compatibility": { "minimum": "0.93.0" } }]
+  },
+  "esmodules": ["scripts/fumble-recovery.js"],
+  "url": "https://github.com/kallesen1990/cpr-fumble-recovery-fix",
+  "manifest": "https://raw.githubusercontent.com/kallesen1990/cpr-fumble-recovery-fix/main/module.json",
+  "download": "https://github.com/kallesen1990/cpr-fumble-recovery-fix/archive/refs/heads/main.zip"
+}
